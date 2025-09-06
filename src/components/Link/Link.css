@@ -1,0 +1,8 @@
+.link {
+    color: #61dafb;
+    font-size: 1.9em;
+    cursor: pointer;
+}
+.link:hover {
+    color:white;
+}
