@@ -2,15 +2,15 @@
 
 import "./App.css";
 import Content from "./components/Content/Content";
-import Logo from "./components/Logo/Logo";
-import Link from "./components/Link/Link";
+import Header from "./components/Header/Header";
+import Topblock from "./components/Topblock/Topblock";
 
 export function App() {
 	return (
 		<div className="App">
-			<Logo />
+			<Topblock/>
+			<Header/>
 			<Content />
-			<Link />
 		</div>
 	);
 }

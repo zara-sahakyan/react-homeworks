@@ -1,12 +1,17 @@
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.logo-section {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    width: 80px;
+    padding-left: 20px;
 }
 .logo {
-    height: 40vmin;
-    animation: App-logo-spin infinite 20s linear;
+   width: 48px;
+}
+.link-version {
+   font-size: 13px;
+   color: rgb(94, 104, 126);
+   cursor: pointer;
+   padding-left: 5px;
+   text-decoration: none;
 }

@@ -1,0 +1,27 @@
+.menu {
+  display: flex;
+  align-items: center;
+  padding-left: 10px;
+  padding-right: 20px;
+}
+ul {
+  list-style-type: none;
+  display: flex;
+  align-items: center;
+}
+li {
+  padding: 0 10px;
+  cursor: pointer;
+}
+li:last-child {
+  padding: 0;
+}
+img {
+  width: 25px;
+}
+.xa {
+  width: 30px;
+}
+.github {
+  width: 30px;
+}

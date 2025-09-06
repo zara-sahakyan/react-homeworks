@@ -1,5 +1,38 @@
-.content-txt {
-   font-size: 1.9em;
-   color: white;
-   text-align: center;
+.big-logo {
+   width: 112px;
+    margin: 95px 0 0 0;
+}
+h1 {
+   font-size: 52px;
+   margin: 10px;
+}
+p {
+   font-size: 32px;
+   color:rgb(64, 71, 86);
+   margin: 8px;
+}
+.btn  {
+    padding: 12px 24px;
+    font-size: 17px;
+    border-radius: 24px;
+    border: none;
+    cursor: pointer;
+}
+.button-container {
+   margin-top: 10px;
+}
+.blue-btn {
+    background-color: rgb(8, 126, 164);
+    color: rgb(255, 255, 255);
+}
+.white-btn {
+   border: 1px solid rgb(229, 231, 235);
+   background-color: white;
+   margin-left: 10px;
+}
+.white-btn:hover {
+   background-color: rgba(120, 131, 155, .05);
+}
+.btn:hover {
+   opacity: 0.8;
 }

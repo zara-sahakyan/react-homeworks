@@ -1,10 +1,14 @@
-
 import './Logo.css'
-import logo from '../../logo.svg';
-
+import logo from '../../logo.png';
 const Logo = () => {
     return (
-        <img src={logo} className="logo" alt="logo" />
+        <div className="logo-section">
+            <img src={logo} className="logo" alt="logo" />
+                    <a className="link-version"
+            href="https://react.dev/versions"
+            target="_blank"
+            >v19.1</a>
+        </div>
     );
 };
 
