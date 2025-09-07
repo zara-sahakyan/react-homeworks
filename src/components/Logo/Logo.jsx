@@ -1,5 +1,5 @@
 import './Logo.css'
-import logo from '../../logo.png';
+import logo from '../../assets/images/logo.png';
 const Logo = () => {
     return (
         <div className="logo-section">

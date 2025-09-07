@@ -1,7 +1,7 @@
 import './Menu.css'
-import w3 from '../../w3.png';
-import xa from '../../xa.png';
-import github from '../../github.png';
+import w3 from '../../assets/images/w3.png';
+import xa from '../../assets/images/xa.png';
+import github from '../../assets/images/github.png';
 
 const Menu = () => {
     return (

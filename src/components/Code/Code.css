@@ -1,0 +1,63 @@
+.video {
+  display: flex;
+  flex-direction: row;
+  width: 100%;
+  justify-content: center;
+  margin: 35px 0;
+  align-items: center;
+}
+
+.red-code {
+  color: rgb(215, 58, 73);
+}
+
+.man-code {
+  color: rgb(111, 66, 193);
+}
+
+.blue-code {
+  color: rgb(0, 92, 197);
+}
+
+.black-code {
+  color: rgb(36, 41, 46);
+}
+
+.green-code {
+  color: rgb(34, 134, 58);
+}
+
+.pl-30 {
+  padding-left: 30px;
+}
+
+.code-section {
+  border: 1px solid rgb(229, 231, 235);
+  background: white;
+  border-radius: 0 0 20px 20px;
+  padding: 10px;
+}
+
+.code-section p {
+  font-size: 17px;
+}
+
+.title-video {
+  border: 1px solid rgb(229, 231, 235);
+  border-radius: 20px 20px 0 0;
+  color: rgb(94, 104, 126);
+  font-size: 13px;
+  background-color: rgb(246, 247, 249);
+  padding: 14px 20px;
+  margin: 0;
+  border-bottom: none;
+}
+
+.myDiv:hover,
+.myThumbnail:hover,
+.myH3:hover,
+.myA:hover,
+.myP:hover,
+.myLikeBtn:hover {
+  background-color: rgb(246, 240, 199);
+}

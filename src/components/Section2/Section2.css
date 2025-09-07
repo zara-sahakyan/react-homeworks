@@ -1,0 +1,24 @@
+.visual-section {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    min-height: 320px;
+    height: 100%;
+    align-items: flex-start;
+    padding: 20px;
+    border: 1px solid rgb(229, 231, 235);
+    border-radius: 0 20px 20px 0;
+    background: linear-gradient(176deg, rgba(238, 174, 202, 0.3) 0%, rgba(173, 184, 224, 0.74) 73%, rgba(200, 216, 182, 0.93) 94%, rgba(208, 225, 171, 1) 100%, rgba(148, 187, 233, 0.72) 100%);
+}
+
+.link-wrapper {
+    display: flex;
+    flex-direction: column;
+    margin-left: 15px;
+}
+
+.quantity-videos {
+    color: rgb(35, 39, 47);
+    font-weight: 700;
+    font-size: 20px;
+}

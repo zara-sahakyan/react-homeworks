@@ -1,5 +1,5 @@
 import './Search.css'
-import search from '../../search.png';
+import search from '../../assets/images/search.png';
 
 const Search = () => {
     return (

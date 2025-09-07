@@ -1,0 +1,48 @@
+.div-wrapper {
+  width: 590px;
+  background-color: white;
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px;
+  box-sizing: border-box;
+  flex-direction: column;
+  max-height: 370px;
+  overflow-y: scroll;
+}
+
+.video-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  width: 100%;
+  position: relative;
+}
+
+.video-wrapper button {
+  position: absolute;
+  left: 95%;
+  cursor: pointer;
+  border: none;
+  background: transparent;
+}
+
+.video-wrapper button:hover {
+  background: rgba(35, 39, 47, .05);
+  border-radius: 20px;
+  padding: 6px 6px;
+}
+
+.link-wrapper a {
+  color: rgb(35, 39, 47);
+  text-decoration: none;
+}
+
+.link-wrapper a:first-child {
+  font-weight: 600;
+}
+
+.video-img {
+  width: 144px;
+}

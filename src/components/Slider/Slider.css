@@ -1,0 +1,38 @@
+.slider-row {
+    overflow: hidden;
+    width: 100%;
+    margin: 55px 0;
+}
+
+.slider-track {
+    display: flex;
+    width: max-content;
+    animation: scroll-left 20s linear infinite;
+}
+
+.slider-track img {
+    width: 300px;
+    height: auto;
+    margin-right: 30px;
+    border-radius: 20px;
+    object-fit: cover;
+    transform: skew(9deg);
+}
+
+.skewed-opposite1 {
+    transform: skew(-4deg) !important;
+}
+
+.skewed-opposite2 {
+    transform: skew(5deg) !important;
+}
+
+@keyframes scroll-left {
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(-50%);
+    }
+}

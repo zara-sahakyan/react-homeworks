@@ -10,11 +10,16 @@ ul {
   align-items: center;
 }
 li {
-  padding: 0 10px;
   cursor: pointer;
+  padding: 12px 12px;
 }
 li:last-child {
   padding: 0;
+}
+li:hover {
+    background: rgba(35, 39, 47, .05);
+    border-radius: 20px;
+    padding: 12px 12px;
 }
 img {
   width: 25px;
